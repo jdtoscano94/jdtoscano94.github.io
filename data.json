@@ -63,7 +63,7 @@
               "key": "graft",
               "title": "GRAFT: An expandable and tractable representation of scientific semantics for AI agents",
               "authors": "J.D. Toscano, Z. Chai, G.E. Karniadakis",
-              "venue": "arXiv, submitted to Science Advances",
+              "venue": "arXiv, under review",
               "year": 2026,
               "desc": "Agent teams that rewrite their own workflow between generations, improving the algorithms they discover.",
               "links": [
@@ -217,12 +217,30 @@
           "label": "",
           "papers": [
             {
+              "key": "touckans",
+              "title": "Tractable Inference with Kolmogorov-Arnold Networks",
+              "authors": "J.D. Toscano, S. Ranft, Z. Gao, L.-L. Wang, G.E. Karniadakis",
+              "venue": "arXiv",
+              "year": 2026,
+              "desc": "KANs with polynomial outer functions whose expectations, variances, and conserved integrals reduce to exact deterministic recursions, so normalization and conservation can be imposed during training.",
+              "links": [
+                [
+                  "Paper",
+                  "https://arxiv.org/abs/2610.29909"
+                ],
+                [
+                  "Code coming soon",
+                  ""
+                ]
+              ]
+            },
+            {
               "key": "pikans",
               "title": "From PINNs to PIKANs: Recent advances in physics-informed machine learning",
               "authors": "J.D. Toscano, V. Oommen, A.J. Varghese, et al.",
               "venue": "Machine Learning for Computational Science and Engineering",
               "year": 2025,
-              "desc": "A review of architectures, training strategies, and theory for physics-informed learning, MLP and KAN alike.",
+              "desc": "A review of architectures, training strategies, and theory for physics-informed learning, MLP and KAN alike. Ranked #3 among the journal's Top 10 Downloaded Articles in 2025.",
               "links": [
                 [
                   "Paper",
