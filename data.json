@@ -53,8 +53,8 @@
   "pillars": [
     {
       "id": "agentic",
-      "title": "Agentic AI for scientific discovery and numerical algorithms",
-      "blurb": "LLM-based agent teams that diagnose, design, and evolve numerical algorithms for scientific computing. The agents propose methods, run them, read the results, and improve on their own previous attempts, so that algorithm design becomes an autonomous, self-improving loop.",
+      "title": "Agentic AI and foundation models for scientific discovery and numerical algorithms",
+      "blurb": "LLM-based agent teams and foundation models for scientific computing. The agents diagnose, design, and evolve numerical algorithms: they propose methods, run them, read the results, and improve on their own previous attempts, so that algorithm design becomes an autonomous, self-improving loop. The foundation models hold many families of PDEs in a shared latent space, so they can identify the governing equation from a written description, sparse measurements, or examples and reach the precision of a numerical solver.",
       "groups": [
         {
           "label": "",
