@@ -60,10 +60,28 @@
           "label": "",
           "papers": [
             {
+              "key": "olm",
+              "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+              "authors": "J.D. Toscano, Q. Jiang, G.E. Karniadakis",
+              "venue": "arXiv",
+              "year": 2026,
+              "desc": "A world model of 30 PDE families that solves problems from written descriptions, sparse measurements, or examples, then reaches solver precision by imposing the identified equation.",
+              "links": [
+                [
+                  "Paper",
+                  "https://arxiv.org/abs/2612.22806"
+                ],
+                [
+                  "Code coming soon",
+                  ""
+                ]
+              ]
+            },
+            {
               "key": "graft",
-              "title": "GRAFT: An expandable and tractable representation of scientific semantics for AI agents",
+              "title": "GRAFT-ATHENA: Self-Improving Agentic Teams for Autonomous Discovery and Evolutionary Numerical Algorithms",
               "authors": "J.D. Toscano, Z. Chai, G.E. Karniadakis",
-              "venue": "arXiv, under review",
+              "venue": "arXiv, under review at Machine Learning for Computational Science and Engineering",
               "year": 2026,
               "desc": "Agent teams that rewrite their own workflow between generations, improving the algorithms they discover.",
               "links": [
@@ -81,7 +99,7 @@
               "key": "athena",
               "title": "ATHENA: Agentic Team for Hierarchical Evolutionary Numerical Algorithms",
               "authors": "J.D. Toscano, D.T. Chen, G.E. Karniadakis",
-              "venue": "arXiv, under review at npj Artificial Intelligence",
+              "venue": "arXiv, accepted at npj Artificial Intelligence",
               "year": 2025,
               "desc": "A hierarchical team of LLM agents that evolves numerical solvers under a fixed compute budget.",
               "links": [
@@ -143,7 +161,7 @@
               "key": "robust_mraiv",
               "title": "Robust MR-AIV: A Systematic Study of Robustness Improvement and Sensitivity Analysis of MR-AIV",
               "authors": "M. Vaezi, J.D. Toscano, Y. Guo, R.S. Gomolka, G.E. Karniadakis, et al.",
-              "venue": "bioRxiv, accepted at Interface Focus",
+              "venue": "bioRxiv, accepted at Journal of the Royal Society Interface",
               "year": 2026,
               "desc": "How MR-AIV responds to noise, resolution, and modeling choices.",
               "links": [
@@ -219,8 +237,8 @@
             {
               "key": "touckans",
               "title": "Tractable Inference with Kolmogorov-Arnold Networks",
-              "authors": "J.D. Toscano, S. Ranft, Z. Gao, L.-L. Wang, G.E. Karniadakis",
-              "venue": "arXiv",
+              "authors": "J.D. Toscano, S. Ranftl, Z. Gao, L.-L. Wang, G.E. Karniadakis",
+              "venue": "arXiv, under review at Journal of Computational Physics",
               "year": 2026,
               "desc": "KANs with polynomial outer functions whose expectations, variances, and conserved integrals reduce to exact deterministic recursions, so normalization and conservation can be imposed during training.",
               "links": [
@@ -485,8 +503,13 @@
   ],
   "talks": [
     [
+      "Feb 2027",
+      "Tractable Inference with Kolmogorov-Arnold Networks (upcoming). Minisymposium on Advances in Kolmogorov-Arnold Networks, SIAM Conference on Computational Science and Engineering, Pittsburgh.",
+      []
+    ],
+    [
       "Nov 2026",
-      "GRAFT-ATHENA (upcoming). Minisymposium on Agentic AI for Scientific Discovery and Computing, SIAM Conference on Mathematics of Data Science, Salt Lake City.",
+      "GRAFT-ATHENA. Minisymposium on Agentic AI for Scientific Discovery and Computing, SIAM Conference on Mathematics of Data Science, Salt Lake City.",
       [
         [
           "Session",
